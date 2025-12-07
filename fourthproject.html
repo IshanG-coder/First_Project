@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<head>
+    <title>Budget Tracker</title>
+    <link rel="stylesheet" href="./fourthprojec.css">
+</head>
+<body>
+      <main>
+        <div class="outer-wrap">
+            <div class="inner-wrap">
+                <section class="heading">
+                    <p class="title">Budget Recording System</p>
+                    <p class="subtitle">Easiest Way To Track Your Transaction</p>
+                </section>
+
+                <section class="transaction-control">
+                    <div class="action">
+                  <h3>Add Transaction</h3>
+                  <form class="add">
+                    <input type="text" name="source" placeholder="Source" autocomplete="off">
+                    <input type="number" name="amount" placeholder="Amount" autocomplete="off">
+                    <input type="submit" value="Add Trasaction">
+                  </form>
+                  </div>
+                  <div class="stats">
+                    <h3>Statistics</h3>
+                    <p class="balance">
+                        Balance: Rs.<span id="balance"></span>
+                    </p>
+                    <p class="income">
+                        Income: Rs.<span id="income"></span>
+                    </p>
+                    <p class="expenses">
+                        Expenes: Rs.<span id="expenses"></span> 
+                    </p>
+                  </div>
+                </section>
+
+                <section class="transaction-history">
+                      <h3>Transaction History</h3>
+                      <div class="records">
+                      <div class="income">
+                        <h3>Income</h3>
+                        <ul class="income-list">
+                            
+                        </ul>
+                      </div>
+                      <div class="expenses">
+                        <h3>Expenses</h3>
+                        <ul class="expense-list">
+                           
+                        </ul>
+                    </div>
+                      </div>
+                </section>
+            </div>
+        </div>
+      </main>  
+
+    <script src="./fourtproject.js"></script>
+</body>
+</html>

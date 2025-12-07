@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<head>
+    <title>Kanban Application </title>
+    <link rel="stylesheet" href="./fifthprojectt.css">
+</head>
+<body>
+    <main>
+        <div class="outer-wrap">
+            <div class="inner-wrap">
+                <section class="heading">
+                    <p class="title">Kanban Application</p>
+                    <p class="subtitle">Web based Kanban Application to handle project progress</p>
+                </section>
+                <section class="kanban">
+                    <div class="taskbox">
+                        <div class="title">
+                            <p>TODO</p>
+                            <span class="todo">2</span>
+                        </div>
+                        <div class="cards todo">
+                           <form class="card">
+                            <input type="text" name="task" autocomplete="off" disabled="disabled" value="TEST">
+                            <div>
+                                <span class="task-id">#97522</span>
+                                <span>
+                                    <button class="bi bi-pencil edit" data-id=""></button>
+                                    <button class="bi bi-check-lg update hide" data-id=""></button>
+                                    <button class="bi bi-trash3 delete" data-id=""></button>
+                                </span>
+                            </div>
+                           </form>
+                        </div>
+                        <form class="add">
+                            <input type="text" placeholder="New Task" name="task" autocomplete="off" maxlength="30">
+                            <button class="bi bi-plus" data-id="" name="submit"></button>
+                        </form>
+                    </div>
+                         <div class="taskbox">
+                        <div class="title">
+                            <p>InProgress</p>
+                            <span class="pending">3</span>
+                        </div>
+                        <div class="cards pending">
+                           <form class="card">
+                            <input type="text" name="task" autocomplete="off" disabled="disabled" value="TEST">
+                            <div>
+                                <span class="task-id">#97522</span>
+                                <span>
+                                    <button class="bi bi-pencil edit" data-id=""></button>
+                                    <button class="bi bi-check-lg update hide" data-id=""></button>
+                                    <button class="bi bi-trash3 delete" data-id=""></button>
+                                </span>
+                            </div>
+                           </form>
+                        </div>
+                        <form class="add">
+                            <input type="text" placeholder="New Task" name="task" autocomplete="off" maxlength="30">
+                            <button class="bi bi-plus" data-id="" name="submit"></button>
+                        </form>
+                    </div>
+                            <div class="taskbox">
+                        <div class="title">
+                            <p>Completed</p>
+                            <span class="cpmpleted">2</span>
+                        </div>
+                        <div class="cards completed">
+                           <form class="card">
+                            <input type="text" name="task" autocomplete="off" disabled="disabled" value="TEST">
+                            <div>
+                                <span class="task-id">#97522</span>
+                                <span>
+                                    <button class="bi bi-pencil edit" data-id=""></button>
+                                    <button class="bi bi-check-lg update hide" data-id=""></button>
+                                    <button class="bi bi-trash3 delete" data-id=""></button>
+                                </span>
+                            </div>
+                           </form>
+                        </div>
+                        <form class="add">
+                            <input type="text" placeholder="New Task" name="task" autocomplete="off" maxlength="30">
+                            <button class="bi bi-plus" data-id="" name="submit"></button>
+                        </form>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+    <script type="module" src="./fifthpro.js"></script>
+</body>
+</html>

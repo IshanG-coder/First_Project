@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+ <head>
+    <title>Daily quiz</title>
+    <link rel="stylesheet" href="./firstproj.css">
+    <link rel="icon" type="image/x-icon" href=".iamges/favicon.ico">
+ </head>
+  <body>
+     <main>
+        <section class="quiz">
+            <div class="heading">
+                  <p class="title">notNotion</p>
+                  <p class="subtitle">Daily quiz to test your gk</p>
+            </div>
+
+            <div class="result hide">
+                <p></p>
+                <p class="reload">
+                    <!-- onclick this will reload page when you enter try again -->
+                    <button onclick="document.location.reload(true)">Oops!!! Try Again..</button>
+                </p>
+            </div>
+             <form class="quiz-form">
+                <div class="question ">
+                    <p>1. Inside which HTML elements do we put the javascript ?</p>
+                    <div class="option">
+                        <input type="radio" name="q1" value="A" checked>
+                        <label for="">javascript</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" name="q1" value="B" >
+                        <label for="">HTML</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" name="q1" value="C" >
+                        <label for="">scripting</label>
+                     </div>
+                     <div class="option">
+                        <input type="radio" name="q1" value="D" >
+                        <label for="">script</label>
+                     </div>
+                </div>
+                  <div class="question">
+                    <p>2.Where is the correct place to insert a javascript file?</p>
+                    <div class="option">
+                        <input type="radio" name="q2" value="A" checked>
+                        <label for="">Inside head section</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" name="q2" value="B" >
+                        <label for="">At the end of body section</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" name="q2" value="C" >
+                        <label for="">After body section</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" name="q2" value="D" >
+                        <label for="">None</label>
+                    </div>
+                  </div>
+                  <div class="question">
+                    <p>3. What is the correct syntax for referring to an external script called "index.js"?</p>
+                    <div class="option">
+                        <input type="radio" name="q3" value="A" checked>
+                     <!-- &lt; and &gt; ensure that <script> is treated as text, not as an actual HTML element. -->
+                        <label for="">&lt;script name="index.js"&gt;</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" name="q3" value="A" >
+                        <label for=""> &lt;script href="index.js"&gt; </label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" name="q3" value="C" >
+                        <label for="">&lt;script src="index.js"&gt;</label>
+                     </div>
+                     <div class="option">
+                        <input type="radio" name="q3" value="D" >
+                        <label for="">ALL </label>
+                     </div>
+                </div>
+                <div class="question">
+                    <p>4. How do you write "Namaste" in an alert box?</p>
+                    <div class="option">
+                        <input type="radio" name="q4" value="A" checked>
+                        <label for="">pop("Namaste");</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" name="q4" value="B" >
+                        <label for="">alert(Namaste);</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" name="q4" value="C" >
+                        <label for="">popUp("Namaste");</label>
+                     </div>
+                     <div class="option">
+                        <input type="radio" name="q4" value="D" >
+                        <label for="">alter("Namaste");</label>
+                     </div>
+                </div>
+                <div class="question">
+                    <p>5. Which operator is used to assign a value  to a variable?</p>
+                    <div class="option">
+                        <input type="radio" name="q5" value="A" checked>
+                        <label for="">=</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" name="q5" value="B" >
+                        <label for="">*</label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" name="q5" value="C" >
+                        <label for="">+</label>
+                     </div>
+                     <div class="option">
+                        <input type="radio" name="q5" value="D" >
+                        <label for="">-</label>
+                     </div>
+                </div>
+                <div class="submit">
+                    <input type="submit" value="Submit">
+                </div>
+             </form>
+
+        </section>
+     </main>
+     <script src="./firstprojec.js"></script>
+  </body>
+</html>
